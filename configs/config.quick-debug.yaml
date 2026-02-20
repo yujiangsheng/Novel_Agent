@@ -1,0 +1,48 @@
+llm:
+  backend: ollama
+  model: qwen2.5:7b-instruct
+  base_url: http://127.0.0.1:11434
+  timeout: 90
+  temperature: 0.7
+  max_tokens: 1200
+  allow_remote: false
+
+memory:
+  use_vector_store: true
+  vector_dir: .runs/chroma-debug
+  collection: novel_memory_debug
+
+knowledge:
+  enable_web_search: true
+  provider: wikipedia
+  max_results: 2
+  timeout: 15
+
+pipeline:
+  chapters_per_batch: 1
+  enable_parallel_drafting: false
+  max_parallel_workers: 2
+  max_repair_rounds: 1
+  min_reader_score: 6.8
+  enable_style_unify: true
+  enforce_min_chapter_words: true
+  max_expand_rounds: 1
+  enable_final_audit: true
+  auto_apply_final_repairs: false
+  max_final_repair_chapters: 2
+  re_audit_after_final_repairs: true
+
+writing:
+  language: zh
+  target_words: 12000
+  target_chapters: 4
+  min_chapter_words: 1800
+
+privacy:
+  enabled: false
+  enforce_local_only: true
+  disable_vector_store: true
+  persist_logs: true
+  persist_state: true
+  persist_chapters: true
+  persist_reports: true

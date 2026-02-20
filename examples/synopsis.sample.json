@@ -1,0 +1,53 @@
+{
+  "title": "雾港回声",
+  "genre": "都市悬疑",
+  "target_words": 150000,
+  "target_chapters": 40,
+  "narrative_style": {
+    "pov": "第三人称限知",
+    "tone": "压抑克制",
+    "rhythm": "网文节奏"
+  },
+  "themes": ["救赎", "真相与记忆"],
+  "world_rules": [
+    "城市被分为上城与下港，警务数据由财团托管",
+    "私人记忆修复技术非法但广泛存在"
+  ],
+  "characters": [
+    {
+      "name": "林岑",
+      "role": "前刑警",
+      "motivation": "找回失踪妹妹的真相",
+      "secret": "曾参与一场被掩盖的误杀",
+      "flaw": "过度控制，难以信任他人",
+      "ability": "犯罪现场重构",
+      "bottom_line": "不再让无辜者背锅"
+    },
+    {
+      "name": "沈翊",
+      "role": "数据审计师",
+      "motivation": "扳倒垄断财团",
+      "secret": "父亲是财团白手套",
+      "flaw": "道德洁癖",
+      "ability": "信息渗透",
+      "bottom_line": "不伤害平民"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "林岑",
+      "target": "沈翊",
+      "type": "盟友",
+      "trust": 0.35,
+      "hostility": 0.10,
+      "attraction": 0.20,
+      "notes": "互相利用，逐步建立信任"
+    }
+  ],
+  "key_events": [
+    "开端：下港码头爆炸，林岑发现妹妹遗物",
+    "中段反转：沈翊父亲参与篡改证据",
+    "高潮：上城数据塔断电夜，真相直播",
+    "结局：林岑选择公开自身罪责，换取制度重构"
+  ]
+}
